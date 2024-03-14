@@ -1,1 +1,1 @@
-Welcome to the portable-ChatGPT wiki!
+Welcome to the AI-Detectioncar wiki!
